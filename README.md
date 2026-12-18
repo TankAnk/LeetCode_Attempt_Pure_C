@@ -2,7 +2,7 @@
 ## Progress: First 300 Questions
 
 <!-- C-FILE-COUNT:START -->
-**276 / 300 questions completed**
+**278 / 300 questions completed**
 
-`██████████████████░░` **92.0%**
+`███████████████████░` **92.7%**
 <!-- C-FILE-COUNT:END -->
