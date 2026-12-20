@@ -1,4 +1,4 @@
-# My LeetCode attempts in raw C.
+# My LeetCode attempts in pure C.
 ## Progress: First 300 Questions
 
 <!-- C-FILE-COUNT:START -->
